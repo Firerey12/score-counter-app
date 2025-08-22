@@ -1,0 +1,61 @@
+@font-face {
+    font-family: "timer-font";
+    src: url("timer.ttf");
+}
+
+body {
+    margin: 0;
+    background: #1B244A;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.score {
+    background: #080001;
+    color: #F94F6D;
+    text-align: center;
+    padding: 60px 80px;
+    font-family: "timer-font", sans-serif;
+    font-size: 120px;
+    margin-top: 0px;
+    margin-bottom: 30px;
+    width: 140px;
+}
+
+h3 {
+    font-family: "Verdana", sans-serif;
+    font-size: 70px;
+    text-align: center;
+    color: #EEEEEE;
+    margin-bottom: 20px;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    font-family: "timer-font", sans-serif;
+    border: 2px solid #9AABD8;
+    border-radius: 10px;
+    padding: 20px;
+    font-size: 35px;
+    background: none;
+    color: #9AABD8;
+    transition-duration: 0.4s;
+}
+
+button:hover {
+    background: #9AABD8;
+    color: #1B244A;
+}
+
+#new-game-btn {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: block;
+    margin: 15px auto;
+}
